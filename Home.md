@@ -10,4 +10,4 @@ Also a lot of details can be found at [README](https://github.com/solettaproject
 
 # Code
 
-Code is hosted at [github](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
+Code is hosted at [GitHub](https://github.com/solettaproject/soletta-machine-learning) under BSD 3-clauses license.
